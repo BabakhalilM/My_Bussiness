@@ -1,0 +1,346 @@
+{
+  "galleryImages": [
+    {
+      "id": 1,
+      "title": "Atta Chakki Machines",
+      "category": "Machines",
+      "image": "../Images/atta_checky.jpeg",
+      "description": "Professional dry grinding machine"
+    },
+    {
+      "id": 2,
+      "title": "Pulverizer in Action",
+      "category": "Machines",
+      "image": "../Images/masala_machine.jpeg",
+      "description": "Grinding masalas to perfection"
+    },
+    {
+      "id": 3,
+      "title": "Dosa Grinder",
+      "category": "Machines",
+      "image": "../Images/dosa_batter.jpeg",
+      "description": "Making smooth dosa batter"
+    },
+    {
+      "id": 4,
+      "title": "Fresh Jowar Grains",
+      "category": "Products",
+      "image": "../Images/jonalu.webp",
+      "description": "Premium quality sorghum"
+    },
+    {
+      "id": 5,
+      "title": "Chilli Powder Machine",
+      "category": "Machines",
+      "image": "../Images/chilli_machine.jpeg",
+      "description": "Spice grinding specialist"
+    },
+    {
+      "id": 6,
+      "title": "Ragi Grains",
+      "category": "Products",
+      "image": "../Images/rasam_machine.jpeg",
+      "description": "Nutrient-rich finger millet"
+    },
+    {
+      "id": 7,
+      "title": "Customer at Store",
+      "category": "Store",
+      "image": "../Images/sell.jpeg",
+      "description": "Happy customer buying grains"
+    },
+    {
+      "id": 8,
+      "title": "Fresh Grinding",
+      "category": "Process",
+      "image": "../Images/wheat.jpeg",
+      "description": "Our machine in action"
+    }
+  ],
+  "machines": [
+    {
+      "id": 1,
+      "name": "Atta Chakki Machine",
+      "category": "Dry Grinding",
+      "price": "₹10 per kg",
+      "description": "Premium quality dry grinding machine for all types of grains and pulses",
+      "longDescription": "Our Atta Chakki machine is perfect for grinding dry items into fine powder. Built with high-quality motors and durable stones for consistent performance.",
+      "features": [
+        "Grinds wheat, sorghum, millets, and more",
+        "Produces 20-25 kg per hour",
+        "Adjustable fineness settings"
+      ],
+      "uses": [
+        "Sorghum (Jowar) - for healthy rotis",
+        "Wheat - for chapati and bread",
+        "Pearl Millets (Bajra) - for bajra rotla",
+        "Finger Millet (Ragi) - for ragi mudde",
+        "Senaga Bydalu (Chana Dal) - for besan",
+        "Dry Rice - for rice flour"
+      ],
+      "icon": "FaIndustry",
+      "image": "../Images/atta_checky.jpeg",
+      "color": "blue"
+    },
+    {
+      "id": 2,
+      "name": "Pulverizer Machine",
+      "category": "Masala Grinding",
+      "price": "₹30 per kg (depends on Item)",
+      "description": "Multi-purpose pulverizer for wet and dry masala grinding",
+      "longDescription": "",
+      "features": [
+        "Wet and dry grinding capability",
+        "Stainless steel blades",
+        "Quick cleaning system"
+      ],
+      "uses": [
+        "Athrasa (Kajjaya/Adhirasam) - traditional sweet",
+        "Ginger - for ginger paste",
+        "Coconut Powder (Dry & Wet)",
+        "Garlic - for garlic paste",
+        "Kajjikayalu - for sweet filling",
+        "Wet Masalas - for curries",
+        "rava - for rava idli and upma"
+      ],
+      "icon": "FaUtensils",
+      "image": "../Images/masala_machine.jpeg",
+      "color": "green"
+    },
+    {
+      "id": 3,
+      "name": "Dosa Grinding Machine",
+      "category": "Wet Grinding",
+      "price": "₹12 per kg",
+      "description": "Professional wet grinder for dosa batter and chutneys",
+      "longDescription": "Specially designed for South Indian cuisine. Produces smooth, fluffy batter for perfect dosas.",
+      "features": [],
+      "uses": [
+        "Dosa Batter - soft and fluffy",
+        "Chutney - smooth grinding",
+        "Vada Batter - crispy texture",
+        "Senagalu - split into senaga byadalu",
+        "Idli Batter - perfect fermentation",
+        "Wet spices - for curries"
+      ],
+      "icon": "FaSeedling",
+      "image": "../Images/dosa_batter.jpeg",
+      "color": "purple"
+    },
+    {
+      "id": 4,
+      "name": "Chilli Powder Machine",
+      "category": "Spice Grinding",
+      "price": "₹30 per kg",
+      "description": "Specialized machine for spice powders",
+      "longDescription": "High-speed grinder for all types of spices. Maintains aroma and color of spices.",
+      "features": [],
+      "uses": [
+        "Red Chilli Powder",
+        "special for chilli powder purity"
+      ],
+      "icon": "FaFire",
+      "image": "../Images/chilli_machine.jpeg",
+      "color": "red"
+    },
+    {
+      "id": 5,
+      "name": "Coriander Powder Machine",
+      "category": "Spice Grinding",
+      "price": "₹30 per kg",
+      "description": "Specialized machine for spice powders",
+      "longDescription": "High-speed grinder for all types of spices. Maintains aroma and color of spices.",
+      "features": [],
+      "uses": [
+        "Rasam Powder - authentic taste",
+        "Coriander Seeds Powder",
+        "Spice Blends - garam masala",
+        "Cumin Powder"
+      ],
+      "icon": "FaFire",
+      "image": "../Images/chilli_machine.jpeg",
+      "color": "red"
+    }
+  ],
+  "seedsData": [
+    {
+      "id": 1,
+      "name": "Sorghum (Jowar)",
+      "botanical": "Sorghum bicolor",
+      "pricePerKg": "₹40 ",
+      "benefits": [
+        "Gluten-free grain",
+        "High in fiber and protein",
+        "Good for diabetes management",
+        "Rich in antioxidants"
+      ],
+      "uses": [
+        "Jowar roti (bhakri)",
+        "Healthy porridge",
+        "Gluten-free baking",
+        "Animal feed"
+      ],
+      "image": "https://5.imimg.com/data5/SELLER/Default/2023/10/350493213/OL/JH/TF/184676930/whatsapp-image-2023-10-06-at-4-37-02-pm-500x500.jpeg",
+      "color": "orange",
+      "icon": "FaLeaf"
+    },
+    {
+      "id": 2,
+      "name": "Wheat",
+      "botanical": "Triticum aestivum",
+      "pricePerKg": "₹45",
+      "benefits": [
+        "Rich in protein and fiber",
+        "Good source of B vitamins",
+        "Contains iron and magnesium",
+        "Promotes digestive health"
+      ],
+      "uses": [
+        "Whole wheat flour (atta)",
+        "Bread and chapati",
+        "Pasta and noodles",
+        "Breakfast cereals"
+      ],
+      "image": "../Images/wheat.jpeg",
+      "color": "yellow",
+      "icon": "FaLeaf"
+    },
+    {
+      "id": 3,
+      "name": "Pearl Millet (Bajra)",
+      "botanical": "Pennisetum glaucum",
+      "pricePerKg": "₹35",
+      "benefits": [
+        "Cooling effect on body",
+        "Excellent for summer",
+        "High in iron content",
+        "Good for bone health"
+      ],
+      "uses": [
+        "Bajra rotla",
+        "Khichdi",
+        "Healthy snacks",
+        "Porridge for babies"
+      ],
+      "image": "https://th.bing.com/th/id/OIP.24gZQRyP166FgIozV0makAHaEK?w=326&h=208&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "color": "green",
+      "icon": "FaLeaf"
+    },
+    {
+      "id": 4,
+      "name": "Finger Millet (Ragi)",
+      "botanical": "Eleusine coracana",
+      "pricePerKg": "₹55",
+      "benefits": [
+        "Highest calcium content",
+        "Excellent for bones",
+        "Good for weight loss",
+        "Natural relaxant"
+      ],
+      "uses": ["Ragi mudde", "Healthy malt", "Ragi roti", "Baby food"],
+      "image": "https://www.bbassets.com/media/uploads/p/l/40159956_1-super-saver-ragi.jpg",
+      "color": "red",
+      "icon": "FaHeartbeat"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Srinivas Reddy",
+      "location": "Kurnool",
+      "rating": 5,
+      "date": "2024-01-15",
+      "comment": "Excellent dosa grinding machine! The batter comes out perfectly smooth. My tiffin service business has improved significantly.",
+      "product": "Dosa Grinding Machine",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "name": "Lakshmi Devi",
+      "location": "Nandyal",
+      "rating": 5,
+      "date": "2024-01-10",
+      "comment": "The pulverizer is amazing. We grind masalas at home now and the taste is incomparable to store-bought powders.",
+      "product": "Pulverizer Machine",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "name": "Ramesh Babu",
+      "location": "Allagadda",
+      "rating": 4,
+      "date": "2024-01-05",
+      "comment": "Good quality atta chakki. My wife loves making fresh chapati flour now. Customer service is very supportive.",
+      "product": "Atta Chakki Machine",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "name": "Mohan Rao",
+      "location": "Atmakur",
+      "rating": 5,
+      "date": "2023-12-28",
+      "comment": "Best place for traditional grains. The jowar and ragi quality is excellent. Reasonable prices too.",
+      "product": "Grains & Seeds",
+      "verified": true
+    }
+  ],
+  "grindServices": [
+  {
+    "id": 1,
+    "category": "Flours (Atta / Powder)",
+    "iconName": "seedling",
+    "color": "orange",
+    "items": [
+      { "input": "Jonnalu (Jowar)", "output": "Jowar Atta", "note": "Fine roti flour" },
+      { "input": "Ragulu (Ragi)", "output": "Ragi Flour", "note": "For mudde & malt" },
+      { "input": "Godhumalu (Wheat)", "output": "Godhuma Pindi (Atta)", "note": "Chapati / puri flour" },
+      { "input": "Sajjalu (Bajra)", "output": "Bajra Flour", "note": "Bajra rotla" },
+      { "input": "Biyyam (Rice)", "output": "Rice Flour", "note": "For dosa / snacks" },
+      { "input": "Senaga Bydalu (Chana Dal)", "output": "Besan (Gram Flour)", "note": "For pakoda / sweets" },
+      { "input": "Puri Pindi base", "output": "Puri Powder", "note": "Crispy puri batter" }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Batters (Wet Grinding)",
+    "iconName": "utensils",
+    "color": "green",
+    "items": [
+      { "input": "Biyyam + Urad Dal", "output": "Dosa Batter", "note": "Fermented, fluffy" },
+      { "input": "Biyyam (less water)", "output": "Atrasala Batter", "note": "For atrasalu /ariselu/ kajjaya" },
+      { "input": "Biyyam + Urad Dal (extra batter)", "output": "Idli Batter", "note": "Soft & spongy" },
+      { "input": "Pesarapappu + Biyyam", "output": "Pesarattu Batter", "note": "Andhra green gram dosa" },
+      { "input": "Biyyam + Chana Dal", "output": "Vada Batter", "note": "Crispy vadas" }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Sweet Fillings (Purnam)",
+    "iconName": "heartbeat",
+    "color": "red",
+    "items": [
+      { "input": "Pappulu (Dal) + Bellam (Jaggery)", "output": "Pappulu Kajjikaya powder", "note": "For Pappulu Kajjikaya with Bellam" },
+      { "input": "Pappulu (Dal) + Sugar", "output": "pappulu Kajjikaya Powder", "note": "Purnam Kajjikaya Alternative to jaggery" },
+      { "input": "Senaga Pappu + Bellam", "output": "Chana Purnam", "note": "For puran poli" },
+      { "input": "Kobbari + Bellam", "output": "Coconut Purnam", "note": "For kudumulu" }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Masalas (Dry / Wet)",
+    "iconName": "fire",
+    "color": "purple",
+    "items": [
+      { "input": "Endu Mirchi (Dry Chillies)", "output": "Chilli Powder", "note": "Karam podi" },
+      { "input": "Dhaniyalu (Coriander Seeds)", "output": "Coriander Powder", "note": "Curry base" },
+      { "input": "Dhaniyalu (Coriander Leaves)", "output": "Wet Coriander Leaves Masala", "note": "Curry base" },
+      { "input": "Allam (Ginger)", "output": "Ginger Paste", "note": "Wet grinding" },
+      { "input": "Vellulli (Garlic)", "output": "Garlic Paste", "note": "Wet grinding" },
+      { "input": "Kobbari (Coconut) - Dry", "output": "Coconut Powder", "note": "For curries / chutney" },
+      { "input": "Kobbari (Coconut) - Fresh", "output": "Wet Coconut Paste", "note": "For curries" },
+      { "input": "Rasam Podi Mix", "output": "Rasam Powder", "note": "Authentic blend" }
+    ]
+  }
+]
+}
